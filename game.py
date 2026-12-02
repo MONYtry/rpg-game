@@ -1,0 +1,70 @@
+# rpg only text game
+import random
+import time
+
+#entitys + bosses dnd monser buch inspo
+normal_mobs = [
+    {"name": "mini Spider", "hp": " 25", "damage": "2"},
+    {"name": "Goblin", "hp": "30", "damage": "3"},
+    {"name": "Zombie", "hp": "50", "damage": "5"},
+    {"name": "Skeleton", "hp": "75", "damage": "6"},
+    {"name": "", "hp": "", "damage": ""},
+    {"name": "", "hp": "", "damage": ""},
+    {"name": "", "hp": "", "damage": ""},
+    {"name": "", "hp": "", "damage": ""},
+]
+
+bosses = [
+    {"name": "The Lich", "hp": "", "damage": ""},
+    {"name": "The Ancient Dragon", "hp": "", "damage": ""},
+    {"name": "Nekromancer King", "hp": "", "damage": ""},
+]
+
+#wapons and items
+swords = [
+#wooden swords
+{"name": "old wooden sword", "damage": "3"},
+{"name": "wooden sword", "damage": "5"},
+{"name": "perfect wooden sword", "damage": "8"},
+#stone swords
+{"name": "stone sword", "damage": "12"},
+{"name": "stone sword", "damage": "15"},
+{"name": "perfect stone sword", "damage": "18"},
+#iron swords
+{"name": "iron sword", "damage": "21"},
+{"name": "iron sword", "damage": "23"},
+{"name": "perfect iron sword", "damage": "26"},
+#steel swords
+{"name": "steel sword", "damage": "28"},
+{"name": "steel sword", "damage": "30"},
+{"name": "perfect steel sword", "damage": "32"},
+#diamond swords
+{"name": "damaged diamond sword", "damage": "35"},
+{"name": "diamond sword", "damage": "37"},
+{"name": "perfect diamond sword", "damage": "40"},
+#legendary swords un used
+
+
+{"name": "heros sword", "damage": ""},
+{"name": "the legendary sword", "damage": ""},
+]
+
+
+magic = [
+    {"name": "", "hp": "", "damage": ""},
+]
+
+
+bows = [
+    {"name": "", "hp": "", "damage": ""},
+]
+
+
+items = [
+{"name": "", "hp": "", "damage": ""},
+]
+
+print("game started")
+time.sleep(1.5)
+
+print("dungen => get out")
