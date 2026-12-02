@@ -42,9 +42,9 @@ swords = [
 {"name": "damaged diamond sword", "damage": "35"},
 {"name": "diamond sword", "damage": "37"},
 {"name": "perfect diamond sword", "damage": "40"},
+
+
 #legendary swords un used
-
-
 {"name": "heros sword", "damage": ""},
 {"name": "the legendary sword", "damage": ""},
 ]
@@ -64,12 +64,15 @@ items = [
 {"name": "", "hp": "", "damage": ""},
 ]
 
+#infos game start + story
 print("game started")
 time.sleep(1.5)
 
 print("dungen => get out")
 time.sleep(3)
 
+
+#functions
 actions = input("""
 
 look around
@@ -88,3 +91,14 @@ inventory
     ^^use item
 
 """)
+
+
+
+
+
+
+
+
+
+
+
