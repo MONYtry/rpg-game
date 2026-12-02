@@ -68,3 +68,23 @@ print("game started")
 time.sleep(1.5)
 
 print("dungen => get out")
+time.sleep(3)
+
+actions = input("""
+
+look around
+iteract
+open inventory
+    ^^use items
+
+""")
+
+combat_actions = input("""
+
+attack
+flee
+block
+inventory
+    ^^use item
+
+""")
