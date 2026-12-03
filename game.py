@@ -86,15 +86,18 @@ Choose an action:
 """).lower()
 
 if actions == "r":
+    print("You are looking for something")
+    time.sleep(1.5)
+    
     chance = random.randint(1, 100)
 
     if chance <= 60:
         print("You found nothing.")
 
-    elif chance <= 75:
+    elif chance <= 70:
         print("You found an item!")
 
-    elif chance <= 90:
+    elif chance <= 95:
         print("You found a chest!")
 
     else:
