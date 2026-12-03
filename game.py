@@ -63,19 +63,15 @@ bows = [
 items = [
 {"name": "", "hp": "", "damage": ""},
 ]
-
+#________________________________________________________________________________________________
 #infos game start + story
 print("game started")
 time.sleep(1.5)
-
+                                                    # start
 print("dungen => get out")
 time.sleep(3)
-
-
-
-
-
-
+#________________________________________________________________________________________________
+#________________________________________________________________________________________________
 #functions
 actions = input("""
 [r] Look around
@@ -85,6 +81,7 @@ actions = input("""
 Choose an action: 
 """).lower()
 
+#looking around
 if actions == "r":
     print("You are looking for something")
     time.sleep(1.5)
@@ -103,22 +100,30 @@ if actions == "r":
     else:
         print("You found nothing")
 
-        
-
+#interaction
 elif actions == "f":
     print("You try to interact with something.")
-
+    time.sleep(1.5)
     
+    chance = random.randint(1, 100)
+
+    if chance <= 60:
+        print("You found nothing.")
+
+    elif chance <= 80:
+        print("You found an item!")
+
+    elif chance <= 99:
+        print("You found a tresur!")
+
 
 elif actions == "e":
     print("You opened your inventory.")
 
 else:
     print("Invalid input.")
-
-
-
-
+#________________________________________________________________________________________________
+#________________________________________________________________________________________________
 #combat_actions = input("""
 #
 #attack
