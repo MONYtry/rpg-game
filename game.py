@@ -72,15 +72,49 @@ print("dungen => get out")
 time.sleep(3)
 
 
+
+
+
+
 #functions
 actions = input("""
+[r] Look around
+[f] Interact
+[e] Open inventory
 
-look around
-iteract
-open inventory
-    ^^use items
+Choose an action: 
+""").lower()
 
-""")
+if actions == "r":
+    chance = random.randint(1, 100)
+
+    if chance <= 60:
+        print("You found nothing.")
+
+    elif chance <= 75:
+        print("You found an item!")
+
+    elif chance <= 90:
+        print("You found a chest!")
+
+    else:
+        print("You found nothing")
+
+        
+
+elif actions == "f":
+    print("You try to interact with something.")
+
+    
+
+elif actions == "e":
+    print("You opened your inventory.")
+
+else:
+    print("Invalid input.")
+
+
+
 
 combat_actions = input("""
 
@@ -90,15 +124,4 @@ block
 inventory
     ^^use item
 
-""")
-
-
-
-
-
-
-
-
-
-
-
+""" )
