@@ -119,12 +119,12 @@ else:
 
 
 
-combat_actions = input("""
+#combat_actions = input("""
+#
+#attack
+#flee
+#block
+#inventory
+#   ^^use item
 
-attack
-flee
-block
-inventory
-    ^^use item
-
-""" )
+#""" )
