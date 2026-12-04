@@ -102,6 +102,11 @@ while True:
 
     elif chance <= 95:
         print("You found an item!")
+        found_sword = random.choice(items)
+
+        print(found_sword["name"])
+        print(found_sword["buffs"])
+        
         break
     
     else:
